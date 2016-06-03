@@ -20,6 +20,12 @@ Many of these shortcodes also work with activity *groups*, which are covered in 
 
 # Activity Group Shortcodes
 
+PonoRez can be used to create groups of activities. For instance, if a tour runs at 11am, 1pm, and 3pm, each time is an individual activity in the PonoRez system. They can be grouped together using the WordPress plugin administration panel and then used with these shortcodes.
+
+The plugin tries to automate as much of the activity grouping as it can. This saves a lot of work for the website builder. It works best when the activity data in the PonoRez system is **consistent** and **accurate**.
+
+To see an example of an activity group page with shortcodes, check [[Activity Group Example|ActivityGroupExample]]. 
+
 ## pr_group
 ## pr_group_times
 ## pr_total_price
