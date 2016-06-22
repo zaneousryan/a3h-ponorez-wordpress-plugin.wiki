@@ -14,6 +14,7 @@ Many of these shortcodes also work with activity *groups*, which are covered in 
 ## pr_guest_type
 ## pr_hotel_select
 ## pr_hotel_room
+## pr_transportation
 ## pr_check_availability
 ## pr_load_activity
 ## pr_guest
