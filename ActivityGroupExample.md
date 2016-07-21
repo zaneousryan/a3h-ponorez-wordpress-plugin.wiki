@@ -2,8 +2,6 @@
 
 The code below is a complete working page for an **activity group** called "mountains". Activity groups are created on the PonoRez plugin admin panel.
 
-    <h2>Mountains Activity Group</h2>
-    
     <!-- The next line loads the "mountains" group. -->
     [pr_group name="mountains"]
     <h2>Mountain Adventure Tours</h2>
